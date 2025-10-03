@@ -1,0 +1,32 @@
+[33mcommit 823a9f49b85b905a3f9ead54c5925e0aafc86b24[m[33m ([m[1;36mHEAD -> [m[1;32mrdeve[m[33m)[m
+Merge: 7047366 e7fcbf4
+Author: Josue Piedrasanta <Jfpielo1@etsinf.upv.es>
+Date:   Fri Oct 3 17:36:19 2025 +0200
+
+    Merge branch 'feature_HolaMundo' into rdeve
+    Hola es necesario
+    z
+
+[33mcommit 70473663486a4bbce68e3a4a6e85a27e7f9cb7c5[m[33m ([m[1;32mmaster[m[33m)[m
+Author: Josue Piedrasanta <Jfpielo1@etsinf.upv.es>
+Date:   Fri Oct 3 17:32:21 2025 +0200
+
+    Arreglo de hotfix
+
+[33mcommit e7fcbf498631bd6cf7cfa5c7a4bbc7e8b92c6f57[m[33m ([m[1;32mfeature_HolaMundo[m[33m)[m
+Author: Josue Piedrasanta <Jfpielo1@etsinf.upv.es>
+Date:   Fri Oct 3 17:29:24 2025 +0200
+
+    hello.py implementado
+
+[33mcommit 718b255b530f7e58662cc809e5b69cedf47b9725[m
+Author: Josue Piedrasanta <Jfpielo1@etsinf.upv.es>
+Date:   Fri Oct 3 17:21:34 2025 +0200
+
+    version inicial
+
+[33mcommit 69759ddf86633051f3509f6fcd3254fd0161f09b[m
+Author: Josue Piedrasanta <Jfpielo1@etsinf.upv.es>
+Date:   Fri Oct 3 17:18:44 2025 +0200
+
+    Primer commit

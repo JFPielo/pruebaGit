@@ -1,1 +1,2 @@
-print("Hola, mundo")
+def imprimir_saludo():
+    print("Hola, mundo")
